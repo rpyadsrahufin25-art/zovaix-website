@@ -22,9 +22,6 @@
   <!-- Meta Pixel Code -->
   <script src="/assets/js/meta-pixel-1692655265740474.js"></script>
   <!-- End Meta Pixel Code -->
-  <!-- Google Ads tag -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NM4BHQCJ"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','AW-18564699190');function gtag_report_conversion(url){var callback=function(){if(url)window.location=url};gtag('event','conversion',{'send_to':'AW-18564699190/jEckCLLOo7kdELaoq5RF','value':1.0,'currency':'INR','event_callback':callback});setTimeout(callback,900);return false}</script>
   <script>if('serviceWorker'in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ZOVAIX","url":"https://www.zovaix.com/","description":"A connected growth agency for performance marketing, social media, AI automation, website development, CRM systems and media.","areaServed":"Worldwide","founder":{"@type":"Person","name":"Raushan Pratap Yadav"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"ZOVAIX Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Ads and Growth"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social Media Management"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI Automation and CRM"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web Development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Media Production"}}]}}</script>
   <style>
@@ -141,7 +138,7 @@
         if(!name||!business){error.textContent='Please add your name and business so we can make the audit useful.';(!name?document.getElementById('name'):document.getElementById('business')).focus();return}
         if(window.fbq)window.fbq('track','Lead',{content_name:'ZOVAIX Growth Conversation'});
         var message='Hello ZOVAIX team, I would like to discuss growing my business.%0A%0AName: '+encodeURIComponent(name)+'%0ABusiness: '+encodeURIComponent(business)+'%0AWhat I want to improve: '+encodeURIComponent(goal)+'%0AWebsite / Instagram: '+encodeURIComponent(website||'-');
-        success.hidden=false;gtag_report_conversion('https://wa.me/918893216315?text='+message);
+        success.hidden=false;window.location.href='https://wa.me/918893216315?text='+message;
       });
     })();
   </script>
