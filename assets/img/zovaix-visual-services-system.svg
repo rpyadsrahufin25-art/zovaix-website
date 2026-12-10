@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="30" x2="730" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#0B3336"/><stop offset="1" stop-color="#07171D"/></linearGradient>
+    <linearGradient id="lime" x1="130" y1="130" x2="330" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#F0FF9C"/><stop offset=".38" stop-color="#CDF65B"/><stop offset="1" stop-color="#159B82"/></linearGradient>
+    <linearGradient id="blue" x1="408" y1="91" x2="620" y2="326" gradientUnits="userSpaceOnUse"><stop stop-color="#CFFFFF"/><stop offset=".4" stop-color="#77DEFF"/><stop offset="1" stop-color="#146A85"/></linearGradient>
+    <linearGradient id="pink" x1="320" y1="360" x2="570" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB7D8"/><stop offset=".44" stop-color="#FF75B5"/><stop offset="1" stop-color="#75366C"/></linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="23" stdDeviation="18" flood-color="#000" flood-opacity=".6"/></filter>
+  </defs>
+  <rect width="800" height="600" rx="4" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#D9FFF7"><path d="M45 470 740 118"/><path d="M45 520 740 168"/><path d="M45 570 740 218"/><path d="M126 84v432"/><path d="M274 24v432"/><path d="M422 -20v432"/><path d="M570 -64v432"/></g>
+  <path d="M100 394C214 310 266 370 353 284s152-112 291-51" stroke="#CDF65B" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 14"/>
+  <g filter="url(#shadow)"><path d="m117 229 148-83 132 73-148 84z" fill="url(#lime)" stroke="#EFFFF8" stroke-opacity=".7"/><path d="m117 229v82l132 73v-81z" fill="#178E79"/><path d="m249 303 148-84v81l-148 84z" fill="#0A5C61"/></g>
+  <g filter="url(#shadow)"><path d="m401 146 134-76 141 78-134 77z" fill="url(#blue)" stroke="#EFFFF8" stroke-opacity=".7"/><path d="m401 146v84l141 78v-83z" fill="#1E7F91"/><path d="m542 225 134-77v82l-134 78z" fill="#0B4D63"/></g>
+  <g filter="url(#shadow)"><path d="m291 408 155-87 143 80-155 88z" fill="url(#pink)" stroke="#FFF0F8" stroke-opacity=".65"/><path d="m291 408v63l143 80v-62z" fill="#9C3F67"/><path d="m434 489 155-88v63l-155 87z" fill="#5D3157"/></g>
+  <circle cx="100" cy="394" r="8" fill="#07171D" stroke="#77DEFF" stroke-width="3"/><circle cx="353" cy="284" r="8" fill="#07171D" stroke="#CDF65B" stroke-width="3"/><circle cx="644" cy="233" r="8" fill="#07171D" stroke="#FF75B5" stroke-width="3"/>
+</svg>
