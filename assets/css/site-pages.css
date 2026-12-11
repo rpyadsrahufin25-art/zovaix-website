@@ -176,6 +176,7 @@ body:has(#capabilities) .service-card:nth-child(1) .service-card-art,body:has(#c
 .service-rail-art img{position:absolute;z-index:0;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.82;filter:saturate(1.12) contrast(1.06);transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .45s}.service-rail-art--ads img{object-position:50% 46%}.service-rail-art--social img{object-position:50% 48%}.service-rail-art--automation img{object-position:50% 50%}.service-rail-art--web img{object-position:50% 50%}.service-rail-art--media img{object-position:50% 50%}.service-rail-art:after{z-index:1;box-shadow:0 -64px 80px #071d1f80 inset}.service-rail-item.is-active .service-rail-art img{transform:scale(1.06) translate3d(0,-2px,0);opacity:1}.service-rail-item:not(.is-active) .service-rail-art img{filter:saturate(.7) contrast(1.02);opacity:.62}
 .service-rail-art span:nth-of-type(1){left:10%;top:21%}.service-rail-art span:nth-of-type(2){left:35%;top:47%}.service-rail-art span:nth-of-type(3){right:9%;bottom:16%}
 @media(prefers-reduced-motion:reduce){.service-rail-art img{transition:none!important}}
+@media(min-width:1000px){.service-rail-item:nth-child(even){grid-template-columns:minmax(340px,420px) 78px minmax(0,1fr);grid-template-areas:"art marker main"}}
 
 /* Desktop service treatment: the mobile rail stays intact; wide screens get a
    more spacious, asymmetric layout that echoes the desktop Zovaix experience. */
